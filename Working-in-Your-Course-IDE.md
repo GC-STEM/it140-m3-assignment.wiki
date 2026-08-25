@@ -1,51 +1,156 @@
 # Working in Your Course IDE
 
-The IT 140 course IDE includes Visual Studio Code (VS Code) plus extensions and tools for the file types used in this assignment.
+The Module Three Assignment uses several file types in VS Code. Each file type supports a different part of the assignment workflow.
 
-The **Codio Virtual Desktop (CVD)** is the course reference environment. A supported local course IDE configured through the Module One Setup Tasks can also be used.
+The Codio Virtual Desktop (CVD) is the IT 140 reference environment. A supported local computer configured through the Module One Setup Tasks can also be used.
 
-## Open the Assignment Folder
+## Open the Assignment Folder, Not an Individual File
 
-Open the repository itself as the VS Code folder:
+Open the repository folder in VS Code:
 
-`~/Repos/it140-m3-assignment`
+```text
+~/Repos/it140-m3-assignment
+```
 
-This makes the repository README, design files, optional source code, and terminal available in one workspace.
+The Explorer should show `it140-m3-assignment` as the top-level folder. Opening the whole repository lets relative links, extensions, Git integration, and terminal commands work as intended.
 
-## Markdown Files
+## Markdown Files (`.md`)
 
-README, SRS, SDD, and SDW files use Markdown (`.md`).
+README, SRS, SDD, and SDW files use Markdown.
 
-README, SRS, and SDD files normally open in Markdown Preview because they are reference documents. If you want to inspect the Markdown source, use **Open With** and choose the text editor.
+### Open Markdown Preview
 
-The SDW is a working file, so edit its `TODO:` areas directly if you choose to use it.
+To read a Markdown file in a formatted view:
 
-## Draw.io File
+1. Right-click the file in the Explorer.
+2. Choose **Open Preview** or **Open Preview to the Side**.
 
-Open:
+Opening to the side is useful when you want instructions visible while working in another file.
 
-`design/paycheck_calculator.drawio`
+### Edit Only Student Files
 
-The course IDE includes Draw.io integration so the diagram can be edited inside VS Code. Work on the **Paycheck Calculator** tab and use the other tabs as references.
+Most Markdown in this repository is course-provided reference material. The optional `paycheck_calculator_sdw.md` is the Markdown file intended for student working notes.
 
-Save the file in `.drawio` format. Do not convert the graded deliverable to an image or PDF unless the current assignment instructions explicitly add that requirement.
+Do not edit README, SRS, or SDD files in your personal assignment repository.
 
-## Pseudocode File
+## Draw.io File (`.drawio`)
 
-Open:
+`design/paycheck_calculator.drawio` is a graded deliverable.
 
-`design/paycheck_calculator.pseudo`
+With the Draw.io integration installed, selecting the file should open the diagram editor inside VS Code.
 
-The course IDE includes pseudocode support for `.pseudo` files. Edit the text directly and use indentation to show nested steps and branches.
+The template includes tabs for:
 
-## Optional Python File
+- **Paycheck Calculator** — your graded flowchart
+- **README** — template instructions
+- **Symbols** — reference shapes
+- **Snippets** — generic structures
+- **References** — attribution/source information
 
-If you continue into the Construct phase, open:
+### Useful Workflow
 
-`src/paycheck_calculator.py`
+1. Open `design/README.md` in Markdown Preview to the side.
+2. Open `paycheck_calculator.drawio` in the main editor.
+3. Review the README/Symbols/Snippets tabs as needed.
+4. Build your flowchart on the Paycheck Calculator tab.
+5. Save frequently.
 
-Use the VS Code integrated terminal to run it. The repository README and Construct README contain the commands.
+Keep the file in `.drawio` format. Do not replace it with a screenshot, PNG, or PDF.
 
-## Save Frequently
+## Pseudocode File (`.pseudo`)
 
-VS Code is configured to save files automatically after a short delay, but still build the habit of checking that your file is saved before closing VS Code, committing with Git, or submitting in D2L Brightspace.
+`design/paycheck_calculator.pseudo` is the other graded deliverable.
+
+Open it in the regular text editor. The starter contains TODO prompts and a simple structure.
+
+Use indentation consistently so branch membership is easy to see.
+
+### Work Side by Side
+
+A useful Design workflow is:
+
+1. Open the flowchart.
+2. Open pseudocode to the side.
+3. Compare the input, decision, branch processing, and output.
+4. Revise until both represent the same planned program.
+
+## VS Code Explorer
+
+The Explorer helps you move among the SDLC folders:
+
+```text
+analysis/
+design/
+src/
+tests/
+```
+
+Use the folder names as a reminder of the development sequence.
+
+For the required Module Three assignment, your graded work is in `design/`.
+
+## Source Control
+
+VS Code Source Control provides a graphical way to use Git.
+
+A common save-to-GitHub workflow is:
+
+1. Select the **Source Control** icon.
+2. Review changed files.
+3. Stage only the student work files you intended to change.
+4. Enter a short commit message.
+5. Commit.
+6. Sync/Push to GitHub.
+
+The command-line instructions in the repository README provide an alternative.
+
+Before committing, ask:
+
+> "Did I accidentally edit a course-provided file?"
+
+If so, restore it before pushing.
+
+## Integrated Terminal
+
+Use **Terminal > New Terminal** when a repository instruction asks you to run a command.
+
+Common uses in Module Three include:
+
+- checking Git status;
+- committing/pushing work;
+- running the optional Python program; and
+- running the optional test file.
+
+Windows users should use the configured PowerShell or Git Bash terminal rather than Command Prompt when following the repository's shell commands.
+
+## Optional Python File (`.py`)
+
+Only open `src/paycheck_calculator.py` for editing after the graded design is complete if you choose the optional construction practice.
+
+The starter includes a `main()` function and main guard as scaffolding. You do not need to master those concepts yet.
+
+Run the optional program from the repository root:
+
+```bash
+python3 src/paycheck_calculator.py
+```
+
+## Problems Panel and Error Indicators
+
+During optional Python practice, VS Code may underline syntax problems or show them in the **Problems** panel.
+
+Treat these indicators as clues. Read the message, correct one problem, and run again.
+
+## GitHub Actions Are Separate From VS Code
+
+After a push, GitHub runs Assignment Checks in your personal repository. VS Code does not automatically submit anything to D2L.
+
+Remember:
+
+> **VS Code = development environment**
+>
+> **GitHub = repository and backup**
+>
+> **D2L Brightspace = assignment submission, grading, and instructor feedback**
+
+Return to [[Home]] or continue to [[Testing and Debugging]].

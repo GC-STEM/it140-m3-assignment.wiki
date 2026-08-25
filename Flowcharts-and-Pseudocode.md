@@ -1,66 +1,201 @@
 # Flowcharts and Pseudocode
 
-Flowcharts and pseudocode are two ways to design program logic before writing executable code.
+Module Three asks you to represent the same paycheck-calculator design in two forms:
 
-This page explains how to think about the tools. It intentionally does **not** provide a completed paycheck-calculator solution.
+- a **flowchart**; and
+- **pseudocode**.
 
-## Flowcharts
+Both are design tools. Neither is Python code.
 
-A flowchart represents program flow visually.
+This page explains the tools without giving you a completed paycheck solution.
 
-For this assignment, the Guidelines and Rubric requires appropriate symbols and arrows for:
+## Why Use Two Representations?
+
+Different representations reveal different kinds of design problems.
+
+A flowchart makes it easier to see:
+
+- sequence;
+- branches;
+- where paths split;
+- where paths rejoin; and
+- whether a path accidentally goes nowhere.
+
+Pseudocode makes it easier to see:
+
+- detailed order;
+- variables or values involved;
+- calculations;
+- indentation; and
+- which statements belong to a branch.
+
+If the two designs disagree, the disagreement is useful evidence that the logic needs another review.
+
+## Flowchart Symbols Required by the Assignment
+
+The Module Three assignment specifically calls for appropriate symbols and arrows for:
 
 - Start and end points
 - Input and output
 - Decision branching
 - Processing steps
 
-A decision creates multiple possible paths. The arrows should make it clear where each path goes and how the paths continue toward the end of the program.
+The provided Draw.io template includes a **Symbols** tab you can use as a reference.
 
-### Use the Template Tabs
+### Start / End
 
-Open `design/paycheck_calculator.drawio` and use:
+A terminator symbol marks where the algorithm begins or ends.
 
-- **Paycheck Calculator** — your work page
-- **README** — template instructions
-- **Symbols** — approved symbol examples
-- **Snippets** — examples of common flowchart constructs
-- **References** — sources behind the template conventions
+A reader should be able to identify one clear starting point and follow the arrows until the solution ends.
 
-The Symbols and Snippets tabs are references, not pieces of a completed answer. Choose and arrange the items that match your own design.
+### Input / Output
 
-## Pseudocode
+An input/output symbol represents information entering or leaving the program.
 
-Pseudocode describes program logic in structured plain language.
+For a generic example:
 
-Good pseudocode is:
+> INPUT value
 
-- Ordered
-- Readable
-- Indented to show structure
-- Detailed enough to guide later coding
-- Independent of exact Python syntax
+or
 
-The assignment asks you to use appropriate keywords such as `IF`, `ELSE`, and `LET` where they fit your solution.
+> OUTPUT result
 
-## Keep the Two Designs Consistent
+Use your assignment requirements to determine what the actual paycheck design needs.
 
-A useful review technique is to trace both artifacts from beginning to end and ask:
+### Processing
 
-- Do they request the same input?
+A process symbol represents work such as a calculation or assignment.
+
+Generic example:
+
+> Calculate total from known values
+
+Do not use the shape merely as a box around every piece of text. The symbol communicates that processing occurs at that point.
+
+### Decision
+
+A decision symbol asks a question that creates different possible paths.
+
+Generic example:
+
+> condition true?
+
+The outgoing arrows should make the alternatives clear, commonly with labels such as **Yes/No** or **True/False**.
+
+Every branch needs somewhere to go.
+
+## Arrows Matter
+
+Flowchart arrows show execution order.
+
+When reviewing your chart, follow the arrows literally. Do not assume a reader will guess the intended next step because two shapes happen to be close together.
+
+Check:
+
+- every required step has an incoming path when appropriate;
+- every non-End step has a next step;
+- each decision has all needed outgoing paths; and
+- every possible path eventually reaches End.
+
+## Pseudocode Is Structured Logic
+
+Pseudocode describes an algorithm in human-readable steps without requiring exact Python syntax.
+
+A generic structure might look like:
+
+```text
+BEGIN example
+    INPUT value
+
+    IF condition THEN
+        LET result = processing_for_one_case
+    ELSE
+        LET result = processing_for_other_case
+    ENDIF
+
+    OUTPUT result
+END example
+```
+
+This example demonstrates **structure only**. It does not provide the paycheck condition or paycheck calculations.
+
+## Indentation Communicates Membership
+
+Indentation helps a reader see which statements belong inside a branch.
+
+Compare:
+
+```text
+IF condition THEN
+    PROCESS one_case
+ELSE
+    PROCESS other_case
+ENDIF
+```
+
+The indented lines visually belong to the branch above them.
+
+This same idea will matter when you later write Python, where indentation is part of the language syntax.
+
+## Keywords Make Intent Clear
+
+The assignment suggests pseudocode keywords such as:
+
+- `IF`
+- `ELSE`
+- `LET`
+
+Your starter also suggests keywords such as `INPUT` and `OUTPUT` because they make the design easier to read.
+
+Use keywords consistently. The goal is clear logic, not memorizing one universal pseudocode language.
+
+## Branching Must Cover the Required Cases
+
+The paycheck requirements describe two pay-rule cases separated by a boundary.
+
+Your design needs a decision structure that accounts for all values covered by those rules.
+
+The repository deliberately does not tell you which exact comparison operator to write. Use your Analyze work and the wording **first 40 hours** versus **above 40 hours** to create and verify your own condition.
+
+## Compare the Two Designs Side by Side
+
+After both are complete, ask:
+
+- Do they obtain the same input?
 - Do they make the same decision?
-- Do they perform the same work on each path?
-- Do they produce the same output?
+- Do the corresponding branches perform the same work?
+- Do they treat exactly 40 hours the same way?
+- Do they produce the same result?
+- Do they output the same required information?
 
-If the answers differ, revise the designs before submitting.
+If the answer to any question is no, revise the design before submitting.
 
-## Ask for Help Without Asking for the Answer
+## Trace a Case
 
-Good questions focus on a concept or tool, for example:
+You can test design logic without Python.
 
-- Which symbol type represents a decision?
-- How does indentation show an `IF` branch in pseudocode?
-- Why does the 40-hour boundary need special attention?
-- How do I connect two shapes in Draw.io?
+1. Choose a verification case from the SRS.
+2. Follow that value through the flowchart.
+3. Record the expected result.
+4. Follow the same value through the pseudocode.
+5. Compare the paths and result.
 
-Do not ask someone to create the completed flowchart or pseudocode for you. The design itself is the graded work you are practicing.
+Try a boundary case as well as an ordinary case.
+
+## Common Design Problems to Look For
+
+Without giving away the solution, common structural problems include:
+
+- using the wrong symbol type;
+- missing arrows;
+- a decision path that does not continue;
+- pseudocode with inconsistent indentation;
+- one artifact containing logic missing from the other;
+- accidentally treating the boundary differently in the two artifacts; and
+- adding input-validation or formatting requirements that the assignment never states.
+
+## Before Submission
+
+Use the checklist in `design/README.md` and the current D2L rubric. GitHub Assignment Checks can verify file structure and starter completion state, but they cannot judge whether the design logic deserves a particular grade.
+
+Return to [[Home]] or continue to [[Working in Your Course IDE]].

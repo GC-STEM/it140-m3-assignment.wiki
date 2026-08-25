@@ -8,15 +8,16 @@
 - [[Testing and Debugging]]
 - [[Git and GitHub During the Assignment]]
 - [[Assignment Problems and Support]]
-- [[Sources, Citations, and AI Use]]
+- [[Sources, Citations, and AI Use|Sources-Citations-and-AI-Use]]
 
 ### Assignment
 
 - [Repository README](https://github.com/GC-STEM/it140-m3-assignment)
-- [Analyze](https://github.com/GC-STEM/it140-m3-assignment/tree/main/analysis)
-- [Design](https://github.com/GC-STEM/it140-m3-assignment/tree/main/design)
-- [Construct Practice](https://github.com/GC-STEM/it140-m3-assignment/tree/main/src)
-- [Test Practice](https://github.com/GC-STEM/it140-m3-assignment/tree/main/tests)
+- [Analyze](https://github.com/GC-STEM/it140-m3-assignment/blob/main/analysis/README.md)
+- [Design](https://github.com/GC-STEM/it140-m3-assignment/blob/main/design/README.md)
+- [Submit in D2L](https://learn.snhu.edu/)
+- [Construct Practice](https://github.com/GC-STEM/it140-m3-assignment/blob/main/src/README.md)
+- [Test Practice](https://github.com/GC-STEM/it140-m3-assignment/blob/main/tests/README.md)
 
 ### Support
 
