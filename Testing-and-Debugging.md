@@ -117,8 +117,8 @@ Identify the first step where actual behavior differs from the requirement or de
 
 Change the artifact that is wrong.
 
-- If the design misunderstood the requirement, revise the design.
-- If the design is correct but code differs, revise the code.
+* If the design misunderstood the requirement, revise the design.
+* If the design is correct but code differs, revise the code.
 
 ### Retest
 
