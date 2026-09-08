@@ -1,145 +1,107 @@
 # Git and GitHub During the Assignment
 
-Git and GitHub help you save versions of your work and keep a backup outside the current computer or CVD session.
+Git records versions of your assignment files. GitHub stores your personal repository online so you can back up your work and review automated repository feedback.
 
-They do **not** replace D2L Brightspace for assignment submission.
+GitHub is **not** the assignment submission system. Submit graded work in D2L Brightspace according to the current Guidelines and Rubric.
 
-## Three Different Things
+> Use the top-level README for the exact commands. This page explains the repository model and workflow.
 
-It helps to distinguish:
+Repository README:
 
-- **Local repository** — the `~/Repos/it140-m3-assignment` folder where you work in VS Code
-- **Personal GitHub repository** — your private copy stored on GitHub
-- **Course template repository** — `GC-STEM/it140-m3-assignment`, maintained by the course team
+https://github.com/GC-STEM/it140-m3-assignment
 
-You edit your personal copy, not the course template.
+## The Three Related Copies
 
-## Create Your Personal Repository Once
+Module Three normally involves three related copies:
 
-Follow the top-level repository README the first time you create and clone your personal M3 repository.
+1. **Public course repository:** `GC-STEM/it140-m3-assignment`
+2. **Your personal private GitHub repository:** `it140-m3-assignment` in your account
+3. **Your local clone:** normally `~/Repos/it140-m3-assignment`
 
-After it exists, reopen it instead of running the template-creation command again.
+You edit the **local clone of your personal repository**.
 
-## Save Files vs. Commit Files
+The public course repository provides the starting files and current instructions. Do not edit it directly.
 
-Saving in VS Code writes changes to the local file.
+## Do Not Fork or Use This Template
 
-A Git **commit** records a version of those changes in the repository history.
+Do not select GitHub's **Fork** or **Use this template** buttons for this assignment.
 
-A **push** sends committed changes to your personal GitHub repository.
+The root README provides the supported workflow for creating your personal private repository. Using another GitHub path can interfere with later commands, troubleshooting, or automated checks.
 
-These are separate actions:
+## Create the Personal Repository Only Once
 
-> **Save → Commit → Push**
+Create your personal `it140-m3-assignment` repository one time.
 
-## What Should Change?
+When you return later:
 
-The repository identifies the student-editable files:
+- Open the existing local clone if it is already on your device.
+- If the personal GitHub repository exists but the device has no local clone, clone your **existing personal repository**.
+- Do not create another repository from the public course template.
 
-- `paycheck_calculator_sdw.md` — optional notes
-- `design/paycheck_calculator.drawio` — graded
-- `design/paycheck_calculator.pseudo` — graded
-- `src/paycheck_calculator.py` — optional practice
+## Save, Commit, and Push
 
-Course-managed README, SRS, SDD, test, CI, and configuration files should remain unchanged in a student repository.
+A useful model is:
 
-## Check Before Committing
+> **Edit → Save → Commit → Push**
 
-From the repository root:
+- **Save** writes your current edits to the device.
+- **Commit** records selected changes in local Git history.
+- **Push** sends those commits to your personal GitHub repository.
 
-```bash
-git status
-```
+The root README identifies the student-editable files and provides the current tested command sequence.
 
-Review the file list.
+## Keep Your Personal Repository Private
 
-If you see a course-provided file you did not intend to edit, investigate before committing.
+The supported setup workflow creates your assignment repository as **private**.
 
-## Command-Line Save Workflow
+Keep graded assignment work private unless the course explicitly directs you to share it.
 
-A typical command-line sequence is:
+Do not post completed flowchart or pseudocode solutions in public Issues or Discussions.
 
-```bash
-cd ~/Repos/it140-m3-assignment
-git status
-git add paycheck_calculator_sdw.md design/paycheck_calculator.drawio design/paycheck_calculator.pseudo src/paycheck_calculator.py
-git commit -m "Save Module Three assignment progress"
-git push
-```
+## Working on More Than One Device
 
-If Git says there is nothing to commit, there are no new saved changes for Git to record.
+Using one device for an assignment is the simplest and safest approach.
 
-## VS Code Source Control Workflow
+If you must switch devices:
 
-You can perform the same basic actions through VS Code:
+1. Save, commit, and push current work before leaving the first device.
+2. Use the same personal repository on the second device.
+3. Synchronize from GitHub before editing.
+4. If Git reports a conflict, diverged history, or inability to fast-forward, stop and get help before changing more files.
 
-1. Open **Source Control**.
-2. Review changed files.
-3. Stage intended student-work files.
-4. Enter a commit message.
-5. Commit.
-6. Sync/Push.
+Do not try random merge, reset, rebase, or force-push commands.
 
-Use whichever method helps you understand what is happening.
+The exact synchronization commands remain in the root README.
 
-## GitHub Assignment Checks
+## GitHub Actions After a Push
 
-After a push, GitHub Actions runs the repository's Assignment Checks.
+Each push can run:
 
-A red X while you are still working may mean a graded file is still unchanged from the starter or pseudocode TODOs remain.
+> **IT 140 Checks → Assignment artifact check**
 
-A green check means the automated repository checks passed. It does **not** mean:
+The check reviews basic repository/file conditions and provides formative feedback.
 
-- the design quality was graded;
-- you earned a particular score;
-- your instructor reviewed the work; or
-- the assignment was submitted to D2L.
+A green check is **not a grade** and **does not submit the assignment**.
 
-## Returning Later
+See [[Testing and Debugging]].
 
-Open your existing local repository in VS Code and continue working.
+## GitHub Is Not the Submission System
 
-Do not create another repository from the course template each time you return.
+A successful push backs up your work and can start automated checks.
 
-## Working on Another Computer
+The assignment is submitted separately through D2L Brightspace.
 
-If your personal repository has already been pushed to GitHub, clone that existing repository on the second computer:
+Before submitting:
 
-```bash
-cd ~/Repos
-gh repo clone "$(gh api user --jq .login)/it140-m3-assignment"
-cd it140-m3-assignment
-git status
-```
+1. Save the graded files.
+2. Follow the root README's commit and push workflow.
+3. Review the latest Assignment artifact check.
+4. Upload the two graded files identified by the current Guidelines and Rubric.
 
-Do not create a second personal repository from the template.
+## Recovery and Existing Repository Problems
 
-## Recovery
+If a personal repository or local folder already exists, or if the local copy is damaged, use the recovery section in the current root README.
 
-The repository README contains two recovery patterns:
+Preserve existing work whenever possible. If you are unsure which copy contains the newest work, stop before deleting or renaming anything and ask for help.
 
-- preserve the local folder and restore a fresh clone from your personal GitHub repository;
-- preserve both the local and GitHub copies, then intentionally start over from the current course template.
-
-Use the least destructive option that solves the problem.
-
-## Privacy
-
-Keep your personal assignment repository private as directed by the course workflow.
-
-Do not post completed graded solutions publicly when asking for help.
-
-## Assignment Submission
-
-Even if everything is safely pushed to GitHub, you must still submit the two required files in D2L Brightspace:
-
-- `design/paycheck_calculator.drawio`
-- `design/paycheck_calculator.pseudo`
-
-Remember:
-
-> **GitHub = development and backup**
->
-> **D2L Brightspace = submission, grading, and instructor feedback**
-
-Return to [[Home]] or continue to [[Assignment Problems and Support]].
+See [[Assignment Problems and Support]].

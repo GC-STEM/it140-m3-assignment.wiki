@@ -1,150 +1,114 @@
 # Assignment Problems and Support
 
-Different kinds of problems need different kinds of help. Choosing the right support path can save time and protect your graded work.
+Different questions belong in different places. Choosing the right channel helps you get a useful answer without exposing graded work or private information.
 
-## Assignment Requirements, Grading, or Feedback
+## First: Check the Current Instructions
 
-Contact your instructor through D2L Brightspace when your question is about:
+Before posting a question:
 
-- what the assignment requires;
-- how the rubric will be applied;
-- whether a particular design choice satisfies the assignment;
-- instructor feedback; or
-- a course-specific exception or accommodation.
+1. Read the top-level repository README.
+2. Read the README for the phase you are working on.
+3. Check this wiki for a related explanation.
+4. Search existing GitHub Issues and Discussions.
 
-The current Module Three Assignment Guidelines and Rubric and your instructor take priority over repository or Wiki explanations.
+Repository README:
 
-## Repository-Use Questions
+https://github.com/GC-STEM/it140-m3-assignment
 
-Use [GitHub Discussions](https://github.com/GC-STEM/it140-m3-assignment/discussions) for questions such as:
+## The Assignment Artifact Check Failed
 
-- how to use a provided repository file;
-- how to open a file in VS Code;
-- what a repository instruction means;
-- how the optional practice tools are intended to work; or
-- general questions about the repository workflow.
+The student-facing GitHub Actions job is:
 
-Do not post a completed graded flowchart or pseudocode publicly.
+> **IT 140 Checks → Assignment artifact check**
 
-## Technical Problems With Course-Provided Files or Tools
+If the check reports that one of your editable design files is still in the starter state, contains starter prompts, or has a basic file-format problem, use the feedback to correct your work and push the revision.
 
-Use [GitHub Issues](https://github.com/GC-STEM/it140-m3-assignment/issues) to report a reproducible technical problem with:
+If the workflow appears broken because of a missing provided file, GitHub Actions configuration error, or another technical course-repository problem, report it through Issues.
 
-- a provided starter file;
-- a broken repository link;
-- documentation;
-- a GitHub Actions check;
-- the optional test file; or
-- repository configuration.
-
-A useful technical report includes:
-
-- what you were trying to do;
-- what you expected;
-- what happened instead;
-- the exact error message, if any;
-- whether you are using the CVD, Windows, macOS, or Linux; and
-- enough detail to reproduce the problem without sharing your completed graded solution.
-
-## Course IDE Setup Problems
-
-If the problem is with the course IDE itself rather than the M3 assignment files, return to the [Module One Setup Tasks](https://github.com/GC-STEM/it140-m1-setup-tasks).
-
-Examples include:
-
-- GitHub authentication is not working;
-- VS Code extensions are missing;
-- the Draw.io integration does not open;
-- Git or GitHub CLI is unavailable; or
-- a local computer was not configured through the course setup process.
-
-## GitHub Authentication Problems
-
-Start with:
-
-```bash
-gh auth status
-```
-
-Confirm that the GitHub account you use for IT 140 is active.
-
-If it is not, follow the GitHub section of the Module One Setup Tasks rather than repeatedly running assignment repository-creation commands.
-
-## Repository Already Exists
-
-If GitHub reports that `it140-m3-assignment` already exists, you probably already created your personal repository.
-
-Do not immediately delete it.
-
-Instead:
-
-1. Check your GitHub account for the existing private repository.
-2. Check `~/Repos` for the local assignment folder.
-3. Open the existing work if it is the copy you want to keep.
-
-The repository README contains safe restore/restart procedures when a fresh copy is actually needed.
-
-## Draw.io Does Not Open
-
-Check that:
-
-- you opened the entire repository folder in VS Code;
-- the Draw.io extension from the Module One Setup Tasks is installed/enabled; and
-- the file still has the `.drawio` extension.
-
-Do not convert the required assignment file to an image or PDF simply because the editor is not opening.
-
-## Pseudocode Looks Like Plain Text
-
-That is okay. A `.pseudo` file is a text file.
-
-The important requirements are the logic, organization, indentation, and appropriate keywords described by the assignment—not a particular visual editor appearance.
-
-## GitHub Assignment Check Is Red
-
-Open the most recent **Assignment Checks** run and read the failed step.
-
-Common reasons while working include:
-
-- a graded design file is still unchanged from the starter;
-- pseudocode TODO prompts remain;
-- a course-provided file was changed;
-- the Draw.io XML was damaged; or
-- a required file is missing.
-
-A red X does not itself determine your assignment grade.
-
-## Optional Python Test Fails
-
-If you chose the optional construction practice, compare the failing case with:
-
-1. the SRS;
-2. your flowchart;
-3. your pseudocode; and
-4. your Python program.
-
-Correct the first artifact that is wrong. Do not edit the course-provided test just to make it pass.
+A failed or green check is **not a grade**.
 
 See [[Testing and Debugging]].
 
-## Protect Your Work Before Troubleshooting
+## Git or GitHub Is Not Working
 
-Before any destructive recovery step:
+Start with the exact workflow in the top-level README.
 
-- save your files;
-- commit and push good work when possible; or
-- make a backup copy of the local repository folder.
+Check:
 
-Do not delete or overwrite a working repository simply because a command reports that something already exists.
+- Are you signed into the correct GitHub account?
+- Are you in the local clone of your personal repository?
+- Did you accidentally use Fork or Use this template?
+- Does `git status` show the files you expected?
+- Did the commit succeed?
+- Did the push succeed?
+- Are you looking at your personal repository rather than the public course template?
 
-## Where to Go
+See [[Git and GitHub During the Assignment]].
 
-| Question/problem | Best starting point |
-| --- | --- |
-| Assignment requirement or grade | Instructor / D2L Brightspace |
-| Repository-use question | GitHub Discussions |
-| Technical defect in provided repo content | GitHub Issues |
-| Course IDE setup/authentication | Module One Setup Tasks |
-| Optional testing/debugging | [[Testing and Debugging]] |
+## I Switched Devices and Git Reports a Conflict
 
-Return to [[Home]].
+Stop making changes on both devices.
+
+Do not try random merge, reset, rebase, or force-push commands.
+
+Use the multi-device guidance in the root README and ask for help if the histories cannot be synchronized normally.
+
+## VS Code or a Course Extension Is Not Working
+
+If the problem is limited to this repository, first check whether VS Code opened it in **Restricted Mode**. See [[Working in Your Course IDE]].
+
+If Python, Git, GitHub CLI, VS Code, or course extensions are missing or broken across course repositories, use Module One setup support:
+
+https://github.com/GC-STEM/it140-m1-setup-tasks/wiki/Setup-Problems-and-Support
+
+## Repository or Tool Problem
+
+Use the repository's **Issues** area for a specific technical problem with:
+
+- Repository instructions or broken links
+- Provided starter or reference files
+- Draw.io or pseudocode file behavior in the course IDE
+- GitHub Actions checks
+- Optional test files
+- A reproducible Git/GitHub workflow problem caused by the repository instructions
+
+Issues:
+
+https://github.com/GC-STEM/it140-m3-assignment/issues
+
+Include what you were doing, what you expected, what happened, and the exact error message or Actions summary when applicable.
+
+## Repository-Related Question
+
+Use the repository's **Discussions** area for questions that may help other students understand the repository workflow or tools:
+
+https://github.com/GC-STEM/it140-m3-assignment/discussions
+
+Do **not** ask for or post a completed graded flowchart or pseudocode solution. Ask for resources or explanations that help you discover and correct your own solution.
+
+## Course Content Question
+
+Post questions about course content that are not specific to this repository in your section's **General Questions** discussion topic or another course-approved support channel.
+
+## Submission, Grading, or Feedback Question
+
+Contact your instructor through the course-approved D2L Brightspace channel for questions about:
+
+- Assignment submissions
+- Grades
+- Rubric feedback
+- Deadlines
+- Accommodations
+- Your individual work
+
+## Protect Private and Graded Information
+
+Do not post publicly:
+
+- Passwords or authentication codes
+- GitHub tokens or recovery codes
+- Student identification information
+- Private contact information
+- Complete graded assignment solutions
+
+A screenshot can contain private information outside the area you intended to show. Review screenshots before posting them.

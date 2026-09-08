@@ -1,155 +1,118 @@
 # Testing and Debugging
 
-Testing and debugging are **optional Python-practice topics** in the Module Three repository. They do not add another graded deliverable.
+Module Three is primarily a **design assignment**. The graded work is the flowchart and pseudocode, not the optional Python program.
 
-You can, however, apply the same thinking to your graded design before any code exists.
+Testing still matters because you can review whether your design is complete, internally consistent, and ready to translate into code.
 
-## Verification Before Coding
+> Use the repository README and Design README for the current required checks. This page explains how manual review, GitHub Actions, and optional Python testing differ.
 
-A flowchart and pseudocode can be traced by hand.
+## Review the Two Graded Designs Together
 
-1. Choose an input value.
-2. Follow the arrows in the flowchart.
-3. Determine which branch is taken.
-4. Follow each processing step to the output.
-5. Repeat the same trace through pseudocode.
-6. Compare the result with the SRS verification case.
+Your two graded files should describe the same planned paycheck calculator:
 
-This helps find design errors before they become code errors.
+- `design/paycheck_calculator.drawio`
+- `design/paycheck_calculator.pseudo`
 
-## Useful Module Three Cases
+Compare them requirement by requirement.
 
-The SRS includes:
+For example, ask whether both representations show the same:
 
-- 20 hours — regular-hours case
-- 40 hours — boundary case
-- 41 hours — first hour above the boundary
-- 60 hours — official assignment example
+- Inputs
+- Regular-pay calculation
+- Overtime decision and calculation
+- Final output
+- Overall sequence and branching
 
-The 60-hour result comes directly from the assignment. The other cases are repository learning checks derived from the same pay rules.
+If the flowchart and pseudocode disagree, decide which one does not match the requirements and correct that design.
 
-## Manual Testing of Optional Python
+## Trace a Scenario by Hand
 
-If you implement `src/paycheck_calculator.py`, run it yourself before using automated tests.
+A useful design test is to follow example input through the planned logic without writing Python.
 
-From the repository root:
+Use the current SRS and assignment instructions. For each scenario, ask:
 
-```bash
-python3 src/paycheck_calculator.py
-```
+1. Which branch should be taken?
+2. Which calculations should happen?
+3. What result should be produced?
 
-Enter one verification value and compare the result with what you expect from the requirements.
+Hand tracing helps you find missing steps or inconsistent branches before construction.
 
-Repeat with values that exercise both decision paths and the 40-hour boundary.
+## GitHub Actions: Assignment Artifact Check
 
-## Automated Testing
+Each push to your personal repository runs **IT 140 Checks**.
 
-The repository provides:
+The student-facing Module Three check is:
 
-```text
-tests/test_paycheck_calculator.py
-```
+> **Assignment artifact check**
 
-Run it from the repository root:
+The current automated check can verify basic repository conditions such as:
 
-```bash
-python3 tests/test_paycheck_calculator.py
-```
+- Required course files remain present.
+- Committed changes are limited to student-editable files.
+- After graded work begins, both graded design files have changed from the starter state.
+- The Draw.io file remains readable XML.
+- The pseudocode retains required basic structure and no longer contains starter `TODO:` prompts.
 
-The test file starts your optional program several times, supplies known input, and checks whether the expected numeric paycheck appears in the output.
+To review feedback:
 
-You are not expected to understand or edit all of the test code in Module Three.
+1. Open your personal `it140-m3-assignment` repository on GitHub.
+2. Select **Actions**.
+3. Open the most recent **IT 140 Checks** run.
+4. Open **Assignment artifact check**.
 
-## Why the Tests Allow Flexible Output
+### What a Green Check Means
 
-The official Module Three assignment does not prescribe exact wording or currency formatting for the optional Python implementation.
+A green result means the automated checks passed for the repository state they inspect.
 
-Therefore, the provided tests look for the correct numeric result rather than one exact sentence.
+It does **not** mean:
 
-This is an important testing principle:
+- The flowchart satisfies every rubric criterion.
+- The pseudocode logic is fully correct.
+- Both designs describe exactly the same solution.
+- The assignment has been submitted.
 
-> **Tests should enforce requirements, not preferences that were never requirements.**
+Manual requirement-based review is still necessary.
 
-## PASS, FAIL, and ERROR
+## Optional Construct and Test Practice
 
-### PASS / `ok`
+After the graded designs are complete, you may optionally construct:
 
-The program produced a result matching that verification case.
+`src/paycheck_calculator.py`
 
-Passing all optional tests does not grade the flowchart or pseudocode and does not submit the assignment.
+and use the provided testing practice.
 
-### FAIL
+That optional Python work can help you discover whether your design was clear enough to implement.
 
-The program ran, but its output did not match the expected result for a case.
+If Python construction reveals a design problem, return to the design rather than forcing the code to work around an unclear plan.
 
-Compare:
+## Debugging a Design
 
-1. the SRS requirement;
-2. your flowchart path;
-3. your pseudocode path; and
-4. your Python code.
+You can think of design debugging as finding the source of a mismatch.
 
-Find the first place they disagree.
+If a scenario produces the wrong planned result:
 
-### ERROR
+1. Return to the requirement being checked.
+2. Follow the flowchart path.
+3. Follow the pseudocode path.
+4. Identify where the two designs or the requirement stop agreeing.
+5. Correct one design problem at a time.
 
-The test or program could not complete normally.
+## If the Automated Check Appears Broken
 
-For example, a Python syntax error may prevent the program from running.
+If the check reports a problem caused by your editable files, use the feedback to revise them.
 
-Read the final part of the error message and correct one problem at a time.
+If the workflow appears unable to run because of a missing provided file, GitHub Actions configuration problem, or another technical issue in the course repository, report it through GitHub Issues.
 
-## Debugging Is a Process
+See [[Assignment Problems and Support]].
 
-A simple debugging cycle is:
+## Before Submitting
 
-> **Reproduce → Locate → Correct → Retest**
+Before submitting the two graded design files:
 
-### Reproduce
+1. Review both against the current Guidelines and Rubric.
+2. Compare the flowchart and pseudocode with each other.
+3. Follow the root README's save/commit/push workflow.
+4. Review the latest Assignment artifact check.
+5. Submit the two required graded files through D2L Brightspace.
 
-Use the same input that exposed the problem.
-
-### Locate
-
-Identify the first step where actual behavior differs from the requirement or design.
-
-### Correct
-
-Change the artifact that is wrong.
-
-* If the design misunderstood the requirement, revise the design.
-* If the design is correct but code differs, revise the code.
-
-### Retest
-
-Run the same case again before moving to a different problem.
-
-## Do Not Change the Test to Hide a Program Error
-
-The provided test file is course-managed.
-
-If a test fails because your optional program produces the wrong result, correct the program or design. Do not weaken the test merely to make the output turn green.
-
-## GitHub Assignment Checks vs. Optional Python Tests
-
-These are different tools.
-
-### Assignment Checks
-
-The active GitHub workflow checks repository and graded-file completion state. It intentionally does **not** require the optional Python program to pass.
-
-### Optional Acceptance Tests
-
-The local test file evaluates only the optional Python program against the repository verification cases.
-
-Neither system assigns an instructor grade.
-
-## Boundary Testing
-
-Values near a behavior change are especially useful.
-
-The pay rules change around 40 hours, so checking exactly 40 and just above 40 helps reveal errors that an ordinary value might not expose.
-
-Boundary testing is a general programming habit you will use beyond this assignment.
-
-Return to [[Home]] or continue to [[Git and GitHub During the Assignment]].
+GitHub Actions feedback is formative. Brightspace is the submission and grading system.
