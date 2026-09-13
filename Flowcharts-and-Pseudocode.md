@@ -2,8 +2,8 @@
 
 Module Three asks you to represent the same paycheck-calculator design in two forms:
 
-- a **flowchart**; and
-- **pseudocode**.
+* a **flowchart**; and
+* **pseudocode**.
 
 Both are design tools. Neither is Python code.
 
@@ -15,19 +15,19 @@ Different representations reveal different kinds of design problems.
 
 A flowchart makes it easier to see:
 
-- sequence;
-- branches;
-- where paths split;
-- where paths rejoin; and
-- whether a path accidentally goes nowhere.
+* sequence;
+* branches;
+* where paths split;
+* where paths rejoin; and
+* whether a path accidentally goes nowhere.
 
 Pseudocode makes it easier to see:
 
-- detailed order;
-- variables or values involved;
-- calculations;
-- indentation; and
-- which statements belong to a branch.
+* detailed order;
+* variables or values involved;
+* calculations;
+* indentation; and
+* which statements belong to a branch.
 
 If the two designs disagree, the disagreement is useful evidence that the logic needs another review.
 
@@ -35,10 +35,10 @@ If the two designs disagree, the disagreement is useful evidence that the logic 
 
 The Module Three assignment specifically calls for appropriate symbols and arrows for:
 
-- Start and end points
-- Input and output
-- Decision branching
-- Processing steps
+* Start and end points
+* Input and output
+* Decision branching
+* Processing steps
 
 The provided Draw.io template includes a **Symbols** tab you can use as a reference.
 
@@ -92,10 +92,10 @@ When reviewing your chart, follow the arrows literally. Do not assume a reader w
 
 Check:
 
-- every required step has an incoming path when appropriate;
-- every non-End step has a next step;
-- each decision has all needed outgoing paths; and
-- every possible path eventually reaches End.
+* every required step has an incoming path when appropriate;
+* every non-End step has a next step;
+* each decision has all needed outgoing paths; and
+* every possible path eventually reaches End.
 
 ## Pseudocode Is Structured Logic
 
@@ -141,9 +141,9 @@ This same idea will matter when you later write Python, where indentation is par
 
 The assignment suggests pseudocode keywords such as:
 
-- `IF`
-- `ELSE`
-- `LET`
+* `IF`
+* `ELSE`
+* `LET`
 
 Your starter also suggests keywords such as `INPUT` and `OUTPUT` because they make the design easier to read.
 
@@ -161,12 +161,12 @@ The repository deliberately does not tell you which exact comparison operator to
 
 After both are complete, ask:
 
-- Do they obtain the same input?
-- Do they make the same decision?
-- Do the corresponding branches perform the same work?
-- Do they treat exactly 40 hours the same way?
-- Do they produce the same result?
-- Do they output the same required information?
+* Do they obtain the same input?
+* Do they make the same decision?
+* Do the corresponding branches perform the same work?
+* Do they treat exactly 40 hours the same way?
+* Do they produce the same result?
+* Do they output the same required information?
 
 If the answer to any question is no, revise the design before submitting.
 
@@ -186,13 +186,13 @@ Try a boundary case as well as an ordinary case.
 
 Without giving away the solution, common structural problems include:
 
-- using the wrong symbol type;
-- missing arrows;
-- a decision path that does not continue;
-- pseudocode with inconsistent indentation;
-- one artifact containing logic missing from the other;
-- accidentally treating the boundary differently in the two artifacts; and
-- adding input-validation or formatting requirements that the assignment never states.
+* using the wrong symbol type;
+* missing arrows;
+* a decision path that does not continue;
+* pseudocode with inconsistent indentation;
+* one artifact containing logic missing from the other;
+* accidentally treating the boundary differently in the two artifacts; and
+* adding input-validation or formatting requirements that the assignment never states.
 
 ## Before Submission
 

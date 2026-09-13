@@ -33,13 +33,13 @@ The Guidelines and Rubric in D2L Brightspace is the authoritative assignment sou
 
 It defines:
 
-- the paycheck problem;
-- the regular and overtime pay rules;
-- the required flowchart elements;
-- the pseudocode expectations;
-- the optional code-practice step;
-- what files to submit; and
-- how the two graded artifacts are evaluated.
+* the paycheck problem;
+* the regular and overtime pay rules;
+* the required flowchart elements;
+* the pseudocode expectations;
+* the optional code-practice step;
+* what files to submit; and
+* how the two graded artifacts are evaluated.
 
 Always review the current D2L version before relying on repository summaries.
 
@@ -53,10 +53,10 @@ The repository SRS gives stable requirement identifiers such as `FR-1` and `DR-1
 
 The SRS also distinguishes:
 
-- required behavior;
-- design/file constraints;
-- verification cases; and
-- behaviors that are not required unless the course adds them.
+* required behavior;
+* design/file constraints;
+* verification cases; and
+* behaviors that are not required unless the course adds them.
 
 ### Why include an SRS in CS1?
 
@@ -68,13 +68,13 @@ The SDW is your optional working-notes file.
 
 It asks you to:
 
-- summarize the purpose in your own words;
-- identify input, processing, and output;
-- interpret selected requirements;
-- reason about the 40-hour boundary;
-- plan flowchart and pseudocode structure;
-- connect SRS requirements to both designs; and
-- trace a case through the completed design.
+* summarize the purpose in your own words;
+* identify input, processing, and output;
+* interpret selected requirements;
+* reason about the 40-hour boundary;
+* plan flowchart and pseudocode structure;
+* connect SRS requirements to both designs; and
+* trace a case through the completed design.
 
 The SDW is intentionally question-driven. It should not contain a prewritten solution for you to copy into the graded artifacts.
 
@@ -86,11 +86,11 @@ The SDD answers a different question:
 
 Because **you** create the graded design in Module Three, the SDD cannot contain a completed paycheck algorithm. Instead it explains:
 
-- input/decision/process/output as design categories;
-- the boundary the design must represent;
-- flowchart and pseudocode design constraints;
-- consistency checks; and
-- requirements traceability.
+* input/decision/process/output as design categories;
+* the boundary the design must represent;
+* flowchart and pseudocode design constraints;
+* consistency checks; and
+* requirements traceability.
 
 ## Flowchart Starter
 
@@ -98,11 +98,11 @@ Because **you** create the graded design in Module Three, the SDD cannot contain
 
 The file contains multiple tabs so the reference material stays with the template:
 
-- **Paycheck Calculator** — your graded chart
-- **README** — template instructions
-- **Symbols** — reference shapes
-- **Snippets** — generic constructs
-- **References** — source/attribution information
+* **Paycheck Calculator** — your graded chart
+* **README** — template instructions
+* **Symbols** — reference shapes
+* **Snippets** — generic constructs
+* **References** — source/attribution information
 
 Only the Paycheck Calculator tab contains your graded solution, but the entire `.drawio` file is submitted.
 
@@ -120,11 +120,11 @@ The starter may provide structural scaffolding such as `IF` / `ELSE`, but it doe
 
 It provides:
 
-- a documentation structure;
-- constants from the assignment;
-- a `main()` function scaffold;
-- a main guard; and
-- TODO comments for the implementation.
+* a documentation structure;
+* constants from the assignment;
+* a `main()` function scaffold;
+* a main guard; and
+* TODO comments for the implementation.
 
 You are not expected to have mastered functions yet. The structure is provided so you can focus on translating your design with Module Three concepts.
 

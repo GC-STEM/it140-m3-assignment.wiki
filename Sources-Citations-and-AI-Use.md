@@ -16,12 +16,12 @@ Because institutional guidance can change, follow the current links and wording 
 
 Depending on what you actually use, outside assistance may include:
 
-- websites or online documentation;
-- code or pseudocode examples;
-- books or articles outside the supplied course materials;
-- another person who materially contributed to the solution;
-- IDE-generated code suggestions; or
-- a generative AI chat or coding tool.
+* websites or online documentation;
+* code or pseudocode examples;
+* books or articles outside the supplied course materials;
+* another person who materially contributed to the solution;
+* IDE-generated code suggestions; or
+* a generative AI chat or coding tool.
 
 Do not add a citation merely because a source exists. Acknowledge sources or assistance that actually influenced your work, following current course guidance.
 
@@ -29,14 +29,14 @@ Do not add a citation merely because a source exists. Acknowledge sources or ass
 
 The repository includes course-provided materials such as:
 
-- README files;
-- the SRS;
-- the SDD;
-- the SDW template;
-- Draw.io reference tabs;
-- starter pseudocode;
-- optional Python scaffolding; and
-- tests.
+* README files;
+* the SRS;
+* the SDD;
+* the SDW template;
+* Draw.io reference tabs;
+* starter pseudocode;
+* optional Python scaffolding; and
+* tests.
 
 These materials are part of the course workflow. Follow the current assignment instructions for whether and how course-provided materials need to be cited in your submitted work.
 
@@ -60,10 +60,10 @@ The graded task is to **design** the program logic. The learning value comes fro
 
 Even when an AI tool is permitted, you remain responsible for:
 
-- understanding the submitted design;
-- checking it against the assignment requirements;
-- making sure the flowchart and pseudocode agree; and
-- acknowledging AI use as required by current course guidance.
+* understanding the submitted design;
+* checking it against the assignment requirements;
+* making sure the flowchart and pseudocode agree; and
+* acknowledging AI use as required by current course guidance.
 
 Do not rely on an AI-generated answer that you cannot explain or verify.
 

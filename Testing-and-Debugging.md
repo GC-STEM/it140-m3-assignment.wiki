@@ -10,18 +10,18 @@ Testing still matters because you can review whether your design is complete, in
 
 Your two graded files should describe the same planned paycheck calculator:
 
-- `design/paycheck_calculator.drawio`
-- `design/paycheck_calculator.pseudo`
+* `design/paycheck_calculator.drawio`
+* `design/paycheck_calculator.pseudo`
 
 Compare them requirement by requirement.
 
 For example, ask whether both representations show the same:
 
-- Inputs
-- Regular-pay calculation
-- Overtime decision and calculation
-- Final output
-- Overall sequence and branching
+* Inputs
+* Regular-pay calculation
+* Overtime decision and calculation
+* Final output
+* Overall sequence and branching
 
 If the flowchart and pseudocode disagree, decide which one does not match the requirements and correct that design.
 
@@ -47,11 +47,11 @@ The student-facing Module Three check is:
 
 The current automated check can verify basic repository conditions such as:
 
-- Required course files remain present.
-- Committed changes are limited to student-editable files.
-- After graded work begins, both graded design files have changed from the starter state.
-- The Draw.io file remains readable XML.
-- The pseudocode retains required basic structure and no longer contains starter `TODO:` prompts.
+* Required course files remain present.
+* Committed changes are limited to student-editable files.
+* After graded work begins, both graded design files have changed from the starter state.
+* The Draw.io file remains readable XML.
+* The pseudocode retains required basic structure and no longer contains starter `TODO:` prompts.
 
 To review feedback:
 
@@ -66,10 +66,10 @@ A green result means the automated checks passed for the repository state they i
 
 It does **not** mean:
 
-- The flowchart satisfies every rubric criterion.
-- The pseudocode logic is fully correct.
-- Both designs describe exactly the same solution.
-- The assignment has been submitted.
+* The flowchart satisfies every rubric criterion.
+* The pseudocode logic is fully correct.
+* Both designs describe exactly the same solution.
+* The assignment has been submitted.
 
 Manual requirement-based review is still necessary.
 

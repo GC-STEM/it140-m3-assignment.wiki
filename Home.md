@@ -16,8 +16,8 @@ The graded Module Three path is:
 
 The two graded design files are:
 
-- `design/paycheck_calculator.drawio` — flowchart
-- `design/paycheck_calculator.pseudo` — pseudocode
+* `design/paycheck_calculator.drawio` — flowchart
+* `design/paycheck_calculator.pseudo` — pseudocode
 
 After your graded designs are complete and ready to submit, the repository also lets you continue through the rest of the simplified SDLC for practice:
 
@@ -38,14 +38,14 @@ This assignment intentionally emphasizes **design before code**.
 
 ## Wiki Pages
 
-- [[Understanding the SDLC]] — See how Analyze, Design, Construct, and Test fit together and why the graded path stops after Design.
-- [[Understanding the Assignment Documents]] — Learn the role of the Guidelines and Rubric, SRS, SDD, SDW, starter files, and tests.
-- [[Flowcharts and Pseudocode]] — Review the two graded design tools without receiving a completed paycheck solution.
-- [[Working in Your Course IDE]] — Work with Markdown, Draw.io, pseudocode, Source Control, and optional Python in VS Code.
-- [[Testing and Debugging]] — Trace designs and, if you construct the optional program, use manual and automated tests.
-- [[Git and GitHub During the Assignment]] — Save and back up your work safely without confusing GitHub with assignment submission.
-- [[Assignment Problems and Support]] — Choose the right place to ask a question or report a technical problem.
-- [[Sources, Citations, and AI Use|Sources-Citations-and-AI-Use]] — Track outside assistance and follow the current assignment AI guidance.
+* [[Understanding the SDLC]] — See how Analyze, Design, Construct, and Test fit together and why the graded path stops after Design.
+* [[Understanding the Assignment Documents]] — Learn the role of the Guidelines and Rubric, SRS, SDD, SDW, starter files, and tests.
+* [[Flowcharts and Pseudocode]] — Review the two graded design tools without receiving a completed paycheck solution.
+* [[Working in Your Course IDE]] — Work with Markdown, Draw.io, pseudocode, Source Control, and optional Python in VS Code.
+* [[Testing and Debugging]] — Trace designs and, if you construct the optional program, use manual and automated tests.
+* [[Git and GitHub During the Assignment]] — Save and back up your work safely without confusing GitHub with assignment submission.
+* [[Assignment Problems and Support]] — Choose the right place to ask a question or report a technical problem.
+* [[Sources, Citations, and AI Use|Sources-Citations-and-AI-Use]] — Track outside assistance and follow the current assignment AI guidance.
 
 ## Course IDE Reminder
 
@@ -53,10 +53,10 @@ The Codio Virtual Desktop (CVD) is the IT 140 reference environment. A supported
 
 Inside VS Code, this assignment uses several file types:
 
-- `.md` — Markdown instructions and optional working notes
-- `.drawio` — graded flowchart
-- `.pseudo` — graded pseudocode
-- `.py` — optional Python practice and provided test tools
+* `.md` — Markdown instructions and optional working notes
+* `.drawio` — graded flowchart
+* `.pseudo` — graded pseudocode
+* `.py` — optional Python practice and provided test tools
 
 See [[Working in Your Course IDE]] if you are unsure how to open or work with one of these files.
 
@@ -64,10 +64,10 @@ See [[Working in Your Course IDE]] if you are unsure how to open or work with on
 
 Use the support path that matches the question:
 
-- **Assignment requirements, grading, or instructor feedback:** D2L Brightspace / your instructor
-- **How to use the repository:** GitHub Discussions
-- **Technical problem with a provided repository file, tool, documentation, or check:** GitHub Issues
-- **Course IDE setup problem:** Module One Setup Tasks and support guidance
+* **Assignment requirements, grading, or instructor feedback:** D2L Brightspace / your instructor
+* **How to use the repository:** GitHub Discussions
+* **Technical problem with a provided repository file, tool, documentation, or check:** GitHub Issues
+* **Course IDE setup problem:** Module One Setup Tasks and support guidance
 
 See [[Assignment Problems and Support]] for details.
 

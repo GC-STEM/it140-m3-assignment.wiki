@@ -35,13 +35,13 @@ Start with the exact workflow in the top-level README.
 
 Check:
 
-- Are you signed into the correct GitHub account?
-- Are you in the local clone of your personal repository?
-- Did you accidentally use Fork or Use this template?
-- Does `git status` show the files you expected?
-- Did the commit succeed?
-- Did the push succeed?
-- Are you looking at your personal repository rather than the public course template?
+* Are you signed into the correct GitHub account?
+* Are you in the local clone of your personal repository?
+* Did you accidentally use Fork or Use this template?
+* Does `git status` show the files you expected?
+* Did the commit succeed?
+* Did the push succeed?
+* Are you looking at your personal repository rather than the public course template?
 
 See [[Git and GitHub During the Assignment]].
 
@@ -65,12 +65,12 @@ https://github.com/GC-STEM/it140-m1-setup-tasks/wiki/Setup-Problems-and-Support
 
 Use the repository's **Issues** area for a specific technical problem with:
 
-- Repository instructions or broken links
-- Provided starter or reference files
-- Draw.io or pseudocode file behavior in the course IDE
-- GitHub Actions checks
-- Optional test files
-- A reproducible Git/GitHub workflow problem caused by the repository instructions
+* Repository instructions or broken links
+* Provided starter or reference files
+* Draw.io or pseudocode file behavior in the course IDE
+* GitHub Actions checks
+* Optional test files
+* A reproducible Git/GitHub workflow problem caused by the repository instructions
 
 Issues:
 
@@ -94,21 +94,21 @@ Post questions about course content that are not specific to this repository in 
 
 Contact your instructor through the course-approved D2L Brightspace channel for questions about:
 
-- Assignment submissions
-- Grades
-- Rubric feedback
-- Deadlines
-- Accommodations
-- Your individual work
+* Assignment submissions
+* Grades
+* Rubric feedback
+* Deadlines
+* Accommodations
+* Your individual work
 
 ## Protect Private and Graded Information
 
 Do not post publicly:
 
-- Passwords or authentication codes
-- GitHub tokens or recovery codes
-- Student identification information
-- Private contact information
-- Complete graded assignment solutions
+* Passwords or authentication codes
+* GitHub tokens or recovery codes
+* Student identification information
+* Private contact information
+* Complete graded assignment solutions
 
 A screenshot can contain private information outside the area you intended to show. Review screenshots before posting them.

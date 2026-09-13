@@ -26,12 +26,12 @@ Open the complete `it140-m3-assignment` folder in VS Code so the Explorer shows 
 
 Important files include:
 
-- `paycheck_calculator_sdw.md` — optional working notes
-- `analysis/` — requirements and Analyze guidance
-- `design/paycheck_calculator.drawio` — graded flowchart
-- `design/paycheck_calculator.pseudo` — graded pseudocode
-- `src/paycheck_calculator.py` — optional Python practice
-- `tests/` — optional testing practice
+* `paycheck_calculator_sdw.md` — optional working notes
+* `analysis/` — requirements and Analyze guidance
+* `design/paycheck_calculator.drawio` — graded flowchart
+* `design/paycheck_calculator.pseudo` — graded pseudocode
+* `src/paycheck_calculator.py` — optional Python practice
+* `tests/` — optional testing practice
 
 ## Workspace Trust and Restricted Mode
 
@@ -93,13 +93,13 @@ This file is not one of the two graded Module Three deliverables.
 
 The repository includes `.vscode/extensions.json` recommendations for course-supported tools such as:
 
-- Draw.io
-- Pseudocode support
-- Markdown tools
-- Pylance and Python support
-- Ruff
-- Python Debugger and Python Environments
-- Code Spell Checker
+* Draw.io
+* Pseudocode support
+* Markdown tools
+* Pylance and Python support
+* Ruff
+* Python Debugger and Python Environments
+* Code Spell Checker
 
 If expected extensions appear unavailable, first verify Workspace Trust and your Module One course IDE setup.
 

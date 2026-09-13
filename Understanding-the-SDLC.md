@@ -24,12 +24,12 @@ Analyze focuses on requirements.
 
 For this assignment, you identify:
 
-- the information the program needs;
-- the regular-pay rule;
-- the overtime-pay rule;
-- the boundary at 40 hours;
-- the decision the program must make; and
-- the result the program must produce.
+* the information the program needs;
+* the regular-pay rule;
+* the overtime-pay rule;
+* the boundary at 40 hours;
+* the decision the program must make; and
+* the result the program must produce.
 
 The official Guidelines and Rubric is the authority. The repository SRS reorganizes those requirements so you can review them systematically.
 
@@ -47,18 +47,18 @@ Design turns the requirements into a planned solution.
 
 In Module Three, you create two representations of the same design:
 
-- a **flowchart**; and
-- **pseudocode**.
+* a **flowchart**; and
+* **pseudocode**.
 
 This is the graded work.
 
 Your two artifacts should agree about:
 
-- input;
-- decision logic;
-- processing on each path;
-- the 40-hour boundary; and
-- output.
+* input;
+* decision logic;
+* processing on each path;
+* the 40-hour boundary; and
+* output.
 
 If they disagree, at least one design needs revision before construction.
 
@@ -93,10 +93,10 @@ Testing compares actual behavior with expected behavior.
 
 For the optional Module Three implementation, useful checks include:
 
-- a regular-hours case;
-- exactly 40 hours;
-- a value just above 40 hours; and
-- the 60-hour assignment example.
+* a regular-hours case;
+* exactly 40 hours;
+* a value just above 40 hours; and
+* the 60-hour assignment example.
 
 The repository provides optional automated tests, but you should also understand the expected result yourself.
 
@@ -110,9 +110,9 @@ The arrows in an SDLC diagram can make development look like a one-way process. 
 
 You may discover during:
 
-- **Design** that a requirement was misunderstood → return to Analyze.
-- **Construct** that the design is incomplete → return to Design.
-- **Test** that code and design disagree → correct the appropriate earlier artifact.
+* **Design** that a requirement was misunderstood → return to Analyze.
+* **Construct** that the design is incomplete → return to Design.
+* **Test** that code and design disagree → correct the appropriate earlier artifact.
 
 Returning to an earlier phase is not a failure. It is part of incremental development.
 
@@ -132,12 +132,12 @@ The Software Development Worksheet (SDW) gives you a place to record short worki
 
 It helps you:
 
-- explain requirements in your own words;
-- identify input, processing, and output;
-- think through the 40-hour boundary;
-- plan without writing Python first;
-- map requirements to both graded artifacts; and
-- trace a case through the design.
+* explain requirements in your own words;
+* identify input, processing, and output;
+* think through the 40-hour boundary;
+* plan without writing Python first;
+* map requirements to both graded artifacts; and
+* trace a case through the design.
 
 The SDW is not the graded design itself. Your required work belongs in the `.drawio` and `.pseudo` files.
 

@@ -34,9 +34,9 @@ Create your personal `it140-m3-assignment` repository one time.
 
 When you return later:
 
-- Open the existing local clone if it is already on your device.
-- If the personal GitHub repository exists but the device has no local clone, clone your **existing personal repository**.
-- Do not create another repository from the public course template.
+* Open the existing local clone if it is already on your device.
+* If the personal GitHub repository exists but the device has no local clone, clone your **existing personal repository**.
+* Do not create another repository from the public course template.
 
 ## Save, Commit, and Push
 
@@ -44,9 +44,9 @@ A useful model is:
 
 > **Edit → Save → Commit → Push**
 
-- **Save** writes your current edits to the device.
-- **Commit** records selected changes in local Git history.
-- **Push** sends those commits to your personal GitHub repository.
+* **Save** writes your current edits to the device.
+* **Commit** records selected changes in local Git history.
+* **Push** sends those commits to your personal GitHub repository.
 
 The root README identifies the student-editable files and provides the current tested command sequence.
 
