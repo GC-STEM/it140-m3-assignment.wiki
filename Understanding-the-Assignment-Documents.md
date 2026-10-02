@@ -18,9 +18,9 @@ The repository SRS, SDD, and SDW help organize your work. They do not add graded
 | Artifact | Purpose | Who creates/edits it? | Submit? |
 | --- | --- | --- | :---: |
 | Guidelines and Rubric | Official problem, directions, grading, and submission rules | Course | No |
-| `analysis/paycheck_calculator_srs.md` | Reorganizes official requirements | Course | No |
-| `paycheck_calculator_sdw.md` | Optional guided working notes | Student | No |
-| `design/paycheck_calculator_sdd.md` | Design guidance without a completed solution | Course | No |
+| `analysis/3-3_requirements.md` | Reorganizes official requirements | Course | No |
+| `3-3_worksheet.md` | Optional guided working notes | Student | No |
+| `design/3-3_design.md` | Design guidance without a completed solution | Course | No |
 | `design/paycheck_calculator.drawio` | Graded visual design | **Student** | **Yes** |
 | `design/paycheck_calculator.pseudo` | Graded textual design | **Student** | **Yes** |
 | `src/paycheck_calculator.py` | Optional design-to-code practice | Student, optional | No |

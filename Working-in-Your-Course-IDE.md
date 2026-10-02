@@ -26,7 +26,7 @@ Open the complete `it140-m3-assignment` folder in VS Code so the Explorer shows 
 
 Important files include:
 
-* `paycheck_calculator_sdw.md` — optional working notes
+* `3-3_worksheet.md` — optional working notes
 * `analysis/` — requirements and Analyze guidance
 * `design/paycheck_calculator.drawio` — graded flowchart
 * `design/paycheck_calculator.pseudo` — graded pseudocode
@@ -111,8 +111,8 @@ The root README provides the supported Git workflow for saving progress and sync
 
 A useful distinction is:
 
-> **Save** updates the file on your current device.  
-> **Commit** records selected changes in local Git history.  
+> **Save** updates the file on your current device.
+> **Commit** records selected changes in local Git history.
 > **Push** sends committed changes to your personal GitHub repository.
 
 ## GitHub Actions Is Separate from VS Code
